@@ -122,7 +122,7 @@ public class StreamOperator {
 
         // Distinct & Limit
         List<Integer> distictNumber = randomNumber.stream()
-//               Urutan mempengaruhi
+//               Urutan mempengaruhi ( diekseskusi berurutan )
                 .sorted()
                 .limit(4)
                 .distinct()

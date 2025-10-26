@@ -18,7 +18,7 @@ public class EmployeeApp {
 
 //        No 4.
         employes.stream()
-                .filter(employe -> employe.departement().equalsIgnoreCase("Engineering") && employe.salary() > 75_000)
+                .filter(employe -> employe.departement().equalsIgnoreCase("EngiNeeRing") && employe.salary() > 75_000)
                 .forEach(System.out::println);
 
 //        atau
@@ -31,7 +31,7 @@ public class EmployeeApp {
     /*
     * 1.Cari semua karyawan yang departementnya 'Engineering'
     * 2.Cari semua karyawan yang gajinya > 70_000
-    * 3.Cari semua karyawan yang umurnya > 25 -30
+    * 3.Cari semua karyawan yang umurnya > 25 - 30
     * 4.Cari semua karyawan yang ada di Departmen "Engineering" yang gajinya >75_000
     * 5.Cari semua karyawan yang  departmennya HR atau Marketing
     * 6.Cari semua karyawan yang nama depannya dimulai dari huruf "A"
@@ -41,5 +41,6 @@ public class EmployeeApp {
     * 10. 3 Karyawan teratas yang gajinya > 65_000
     * */
 
+//    Repository -> tempat / file yang digunakan untuk memanipulasi database
 
 }

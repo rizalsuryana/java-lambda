@@ -1,0 +1,7 @@
+model -> repo -> service -> controller
++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+Repository -> tempat / file yang digunakan untuk memanipulasi database
+Service -> Tempat logic, seperti validasi dll
+
+
+
